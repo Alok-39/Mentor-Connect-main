@@ -1,0 +1,42 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_569_814)">
+<rect width="1920" height="1080" fill="white"/>
+<g filter="url(#filter0_f_569_814)">
+<circle cx="76" cy="84" r="200" fill="#DE05FF"/>
+</g>
+<g filter="url(#filter1_f_569_814)">
+<circle cx="1798" cy="134" r="250" fill="#00E0FF"/>
+</g>
+<g filter="url(#filter2_f_569_814)">
+<ellipse cx="699" cy="1174.5" rx="385" ry="227.5" fill="#8400FF"/>
+</g>
+<g filter="url(#filter3_f_569_814)">
+<circle cx="984" cy="384" r="100" fill="#00FF85"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_569_814" x="-524" y="-516" width="1200" height="1200" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="200" result="effect1_foregroundBlur_569_814"/>
+</filter>
+<filter id="filter1_f_569_814" x="1048" y="-616" width="1500" height="1500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="250" result="effect1_foregroundBlur_569_814"/>
+</filter>
+<filter id="filter2_f_569_814" x="-227.8" y="405.2" width="1853.6" height="1538.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="270.9" result="effect1_foregroundBlur_569_814"/>
+</filter>
+<filter id="filter3_f_569_814" x="584" y="-16" width="800" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="150" result="effect1_foregroundBlur_569_814"/>
+</filter>
+<clipPath id="clip0_569_814">
+<rect width="1920" height="1080" fill="white"/>
+</clipPath>
+</defs>
+</svg>

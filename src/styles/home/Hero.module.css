@@ -1,0 +1,48 @@
+.heroSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  width: 100%;
+  overflow: hidden;
+  margin: 60px 30px;
+}
+
+.heroContent {
+  text-align: center;
+  margin: 50px 0;
+  font-family: 'poppins', sans-serif;
+}
+
+.mainHeading {
+  font-size: 3.2rem;
+  font-weight: 650;
+  color: #000000;
+  line-height: 1.2;
+}
+
+.accentText {
+  color: blueviolet;
+}
+
+.subHeading {
+  font-size: 1.2rem;
+  color: #666;
+  margin-top: 20px;
+}
+
+.heroImageWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  width: 70%;
+}
+
+.heroImage {
+  box-shadow: 0 10px 40px rgba(251, 0, 255, 0.594);
+  border-radius: 50px;
+  transition: transform 0.3s ease;
+}
+
